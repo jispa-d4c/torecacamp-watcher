@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(node --version)",
+      "PowerShell(npm --version)",
+      "PowerShell(Move-Item -Destination \".\" -Force)",
+      "PowerShell(npm install -D vitest @vitejs/plugin-react jsdom @testing-library/react @testing-library/jest-dom @testing-library/user-event @types/node)",
+      "PowerShell(npm run test:run)",
+      "PowerShell(npx shadcn@latest init --yes --defaults --base-color zinc)",
+      "PowerShell(npx shadcn@latest init --help)",
+      "PowerShell(npx shadcn@latest init --defaults --force)",
+      "PowerShell(npm run dev)",
+      "Bash(git config *)",
+      "Bash(gh --version)",
+      "Bash(gh auth *)",
+      "Bash(git branch *)",
+      "Bash(git add *)"
+    ]
+  }
+}
